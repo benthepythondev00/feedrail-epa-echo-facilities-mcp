@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "feedrail-epa-echo-facilities-mcp": {
+      "command": "python3",
+      "args": [
+        "./mcp_server.py"
+      ]
+    }
+  }
+}
